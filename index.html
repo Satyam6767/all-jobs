@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Company List</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f6f8;
+      padding: 40px;
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    ul {
+      max-width: 400px;
+      margin: auto;
+      padding: 0;
+    }
+
+    li {
+      list-style: none;
+      background: white;
+      margin-bottom: 15px;
+      padding: 15px;
+      text-align: center;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: bold;
+      box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+      transition: 0.3s;
+    }
+
+    li:hover {
+      background: #4f46e5;
+      color: white;
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>Midbrains technologies</h1>
+  <ul id="companyList"></ul>
+
+  <script>
+    const companies = [
+      { name: "TISSA Technology-pune- Full Stack- 26-12-25", url: "https://www.linkedin.com/posts/snehal-navnale-073012244_hiring-fullstackdeveloper-reactdeveloper-activity-7407018281775222785-l4JT?utm_source=share&utm_medium=member_desktop&rcm=ACoAADUBXt4B3QKChr7QYG5QWaSiOQjSpC0JZzg" },
+      { name: "humancloud-hydrabad- mern 26-12-25", url: "https://www.linkedin.com/posts/vinit-thakur-460307216_hiring-javadeveloper-nodejsdeveloper-activity-7410209951333122049-0Qt_?utm_source=share&utm_medium=member_desktop&rcm=ACoAADUBXt4B3QKChr7QYG5QWaSiOQjSpC0JZzg" },
+      { name: "Vm Edulife-pune react 26-12-25", url: "https://www.naukri.com/job-listings-react-js-developer-hinjewadi-pune-vm-edulife-pune-1-to-5-years-251225010705?src=drecomm_dashboard_apply" },
+      { name: "PurpleTalk- hydrabad- nodejs 26-12-25", url: "https://www.naukri.com/job-listings-node-js-developer-purpletalk-hyderabad-4-to-6-years-241225030182?src=simjobsjd_rt" },
+       { name: "NICE- pune- Software-engineer 26-12-25", url: "https://www.naukri.com/job-listings-software-engineer-nice-interactive-pune-2-to-4-years-241225018207?src=drecomm_apply&sid=17667499327744753&xp=11&px=1" }
+    ];
+
+    const companyList = document.getElementById("companyList");
+
+    companies.forEach(company => {
+      const li = document.createElement("li");
+      li.innerText = company.name;
+
+      li.onclick = () => {
+        window.open(company.url, "_blank");
+      };
+
+      companyList.appendChild(li);
+    });
+  </script>
+
+</body>
+</html>
